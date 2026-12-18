@@ -8,6 +8,9 @@ on:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android-project
 
     steps:
       - name: Checkout source
@@ -58,7 +61,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: extreme-game-booster-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: android-project/app/build/outputs/apk/debug/*.apk
           retention-days: 30
 
       - name: Upload Signed Release APK
@@ -66,5 +69,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: extreme-game-booster-release-apk
-          path: app/build/outputs/apk/release/*.apk
+          path: android-project/app/build/outputs/apk/release/*.apk
           retention-days: 30
