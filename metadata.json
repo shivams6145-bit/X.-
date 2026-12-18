@@ -1,0 +1,6 @@
+{
+  "name": "EXTREME GAME BOOSTER",
+  "description": "Complete native Android 13–16 (API 33–36) Kotlin & Jetpack Compose Game Booster source project with real API telemetry, one-tap optimization engine, auto game detection, high refresh-rate controls, and downloadable project ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

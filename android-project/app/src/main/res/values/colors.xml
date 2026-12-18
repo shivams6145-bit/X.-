@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#FF000000</color>
+    <color name="surface_charcoal">#FF0C0E12</color>
+    <color name="accent_lime">#FFB6FF2E</color>
+    <color name="text_primary">#FFF1F3F5</color>
+</resources>

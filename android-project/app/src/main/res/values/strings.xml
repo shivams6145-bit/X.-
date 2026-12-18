@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EXTREME GAME BOOSTER</string>
+    <string name="channel_monitor_name">Game Monitor Service</string>
+    <string name="channel_monitor_desc">Detects supported game launches and applies user-selected system optimizations.</string>
+    <string name="channel_thermal_name">Thermal Safety Advisories</string>
+    <string name="channel_thermal_desc">Alerts when Android PowerManager reports elevated thermal status. Never disables thermal protection.</string>
+</resources>
